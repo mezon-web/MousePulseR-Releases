@@ -1,4 +1,4 @@
-# MousePulseR
+# MousePulseR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TW91c2VQdWxzZVI)</sup></sub>
 
 Windowsの通知領域で使えるマウスタイマーです。タイマーの実行中に60秒以上操作がないと、マウスポインターを1ピクセル動かしてすぐ元に戻します。
 
@@ -9,7 +9,7 @@ Windowsの通知領域で使えるマウスタイマーです。タイマーの�
 | **[インストーラー版 EXE（約2.5 MB）](https://github.com/mezon-web/MousePulseR-Releases/releases/download/v1.0.0/MousePulseR-v1.0.0-Setup.exe)** | スタートメニューに登録し、サインイン時の自動起動を選べます。 | [SHA-256](https://github.com/mezon-web/MousePulseR-Releases/releases/download/v1.0.0/MousePulseR-v1.0.0-Setup.exe.sha256) |
 | **[ポータブル版 ZIP（約262 KB）](https://github.com/mezon-web/MousePulseR-Releases/releases/download/v1.0.0/MousePulseR-v1.0.0.zip)** | インストール不要。展開して起動します。自動起動の設定はありません。 | [SHA-256](https://github.com/mezon-web/MousePulseR-Releases/releases/download/v1.0.0/MousePulseR-v1.0.0.zip.sha256) |
 
-[使い方](GUIDE.md)　｜　[更新内容](https://github.com/mezon-web/MousePulseR-Releases/releases/tag/v1.0.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MousePulseR-Releases/releases)
+<sup>[使い方](GUIDE.md)　｜　[更新内容](https://github.com/mezon-web/MousePulseR-Releases/releases/tag/v1.0.0)　｜　[変更履歴](CHANGELOG.md)　｜　[リリース一覧](https://github.com/mezon-web/MousePulseR-Releases/releases)</sup>
 
 ## 画面イメージ
 
